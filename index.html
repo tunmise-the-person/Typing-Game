@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Typing trainer</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<nav id="modes" aria-label="Modes"></nav>
+
+<main>
+  <section id="setup">
+    <label>Target WPM <input id="wpm" type="number" min="10" max="250" value="90"></label>
+    <label><input id="ghost" type="checkbox" checked> Pace bot</label>
+    <label id="netWrap"><input id="net" type="checkbox" checked> Online texts</label>
+    <label id="lenWrap">Length
+      <select id="len">
+        <option value="1">Short</option>
+        <option value="2">Medium</option>
+        <option value="3">Long</option>
+      </select>
+    </label>
+    <button id="start" class="primary">Start race</button>
+  </section>
+
+  <section id="customWrap" hidden>
+    <textarea id="custom" rows="4" placeholder="Paste the text you want to type"></textarea>
+  </section>
+
+  <section id="hardWrap" hidden>
+    <label>Add a hard word <input id="newWord" type="text" autocomplete="off"></label>
+    <button id="addWord">Add word</button>
+  </section>
+
+  <p id="msg" role="status"></p>
+
+  <section id="race" hidden>
+    <div class="bars">
+      <div class="bar"><span>You</span><i id="youBar"></i></div>
+      <div class="bar" id="ghostRow"><span>Pace</span><i id="ghostBar"></i></div>
+    </div>
+    <p id="live"></p>
+    <div id="text" aria-label="Text to type"></div>
+  </section>
+
+  <section id="result" hidden>
+    <h2 id="resTitle"></h2>
+    <p id="resBody"></p>
+    <p id="redirect" hidden><span id="redirectText"></span> <button id="stay">Stay here</button></p>
+    <button id="again" class="primary">Next race</button>
+  </section>
+
+  <section id="stats">
+    <h2>Progress</h2>
+    <p id="summary"></p>
+    <div class="cols">
+      <div><h3>Flagged phrases</h3><ul id="phraseList"></ul></div>
+      <div><h3>Hard words</h3><ul id="wordList"></ul></div>
+    </div>
+  </section>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
