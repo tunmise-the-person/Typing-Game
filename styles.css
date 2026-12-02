@@ -46,7 +46,7 @@ button.primary { background: var(--accent); border-color: var(--accent); color: 
 }
 #text .ok { color: var(--ok); }
 #text .cur { background: var(--accent); color: var(--surface); border-radius: 2px; }
-#text .cur.err { background: var(--bad); }
+#text .cur.err { background: var(--bad-bg); color: var(--bad); outline: 1px solid var(--bad); }
 #text .gh { box-shadow: 0 3px 0 var(--ghost); background: var(--ghost-bg); }
 
 h2 { font-size: 20px; margin: 0 0 8px; }
